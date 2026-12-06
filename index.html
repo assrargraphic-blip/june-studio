@@ -301,6 +301,19 @@ section{padding-block:110px}
 .hlc.c{background:var(--blue);color:var(--ink)}
 .hlc .big{font-family:var(--en);font-size:56px;font-weight:600;line-height:1;margin:4px 0 6px}.hlc .big small{font-family:var(--ar);font-size:16px;opacity:.7}
 @media (max-width:1024px){.hl-grid{grid-template-columns:1fr}.hlc{min-height:360px}}
+/* squares */
+.hl-sq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.sq{position:relative;display:block;aspect-ratio:1;overflow:hidden;color:var(--cream)}
+.sq .bg{position:absolute;inset:0;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.sq:hover .bg{transform:scale(1.05)}
+.dr-sq .bg{background:radial-gradient(70% 60% at 50% 45%,rgba(156,109,69,.45),transparent 70%),#0b0806;display:grid;place-items:center}
+.dr-sq .bg img{width:55%}
+.fl-sq .bg{background:#0d0a10 url(fline-6.jpg) center/cover}
+.sq .cap{position:absolute;inset:auto 0 0 0;padding:34px 32px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.sq .en{font-family:var(--en);font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.sq h3{font-size:32px;font-weight:600;margin:6px 0 10px}
+.sq .go{font-size:14px;border-bottom:1px solid currentColor;padding-bottom:2px}
+@media (max-width:760px){.hl-sq{grid-template-columns:1fr}}
 /* process */
 .process{background:var(--ink);color:var(--cream)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(252,251,249,.18)}
@@ -466,10 +479,10 @@ section{padding-block:80px}
 <div class="head reveal">
 <div><div class="eyebrow">At a glance</div><h2 class="h2ar">لمحة سريعة</h2></div>
 </div>
-<div class="hl-grid">
-<a href="identity.html" class="hlc a reveal"><div class="en">Brand Identity</div><h3>الهويات</h3><ul><li>هوية دار رسن</li><li>هوية فيقوري</li><li>هوية F LINE</li><li>شعارات، مطبوعات، تغليف</li></ul><span class="go">شاهد الهويات ←</span></a>
-<a href="work.html" class="hlc b reveal"><div class="en">Websites</div><h3>أعمالنا</h3><ul><li>موقع دار رسن</li><li>منيو فيقوري الإلكتروني</li><li>نظام نقاط ولاء للعملاء</li><li>ربط الدومين والاستضافة</li></ul><span class="go">شاهد أعمالنا ←</span></a>
-<a href="index.html#packages" class="hlc c reveal"><div class="en">Packages</div><h3>الباقات</h3><div class="big">1,500 <small>ر.س</small></div><ul><li>تصميم متجاوب مع الجوال</li><li>شاملة الدومين والاستضافة</li><li>ثلاث باقات تناسبك</li></ul><span class="go">شاهد الباقات ←</span></a>
+<div class="hl-sq">
+<a href="work.html" class="sq dr-sq reveal"><div class="bg"><img src="https://darrasan.online/assets/logo-stack.png" onerror="this.onerror=null;this.src='dr-logo.png'" alt="Dar Rasan"></div><div class="cap"><div class="en">Logo · Identity · Web Design</div><h3>دار رسن</h3><span class="go">شاهد المشروع ←</span></div></a>
+<a href="identity.html#fline" class="sq fl-sq reveal"><div class="bg"></div><div class="cap"><div class="en">Brand Identity · Packaging</div><h3>F LINE</h3><span class="go">شاهد الهوية ←</span></div></a>
+</div>
 </div>
 </div>
 </section>
