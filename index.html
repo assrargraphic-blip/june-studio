@@ -222,7 +222,7 @@ section{padding-block:110px}
 .who p{max-width:700px;margin:0 auto;font-size:17px;opacity:.8}
 /* footer */
 footer{border-top:1px solid var(--line);padding:70px 0 30px;font-size:14px}
-.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
 .fgrid img{width:170px;margin-bottom:16px}
 .fgrid h4{font-family:var(--en);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;opacity:.55;font-weight:500}
 .fgrid ul{list-style:none;display:grid;gap:8px}
@@ -277,7 +277,6 @@ section{padding-block:80px}
 </a>
 <ul>
 <li><a href="#services">الخدمات</a></li>
-<li><a href="#work">أعمالنا</a></li>
 <li><a href="#process">طريقة العمل</a></li>
 <li><a href="#packages">الباقات</a></li>
 <li><a href="#contact">تواصل</a></li>
@@ -345,7 +344,7 @@ section{padding-block:80px}
 <div class="eyebrow">Welcome to</div>
 <div class="big"><span>June /</span><span>Studio</span></div>
 <p>استوديو تصميم يؤمن أن كل علامة تجارية تستحق حضوراً أنيقاً ومدروساً. نبدأ من فهم قصتك، ثم نحوّلها إلى هوية وموقع يتكلمان بلغة واحدة.</p>
-<a href="#work" class="btn">شاهد أعمالنا</a>
+<a href="#services" class="btn">استكشف خدماتنا</a>
 <div class="cats">
 <a href="#services">الهويات التجارية</a><a href="#services">المواقع الإلكترونية</a><a href="#services">السوشال ميديا</a><a href="#services">المطبوعات</a><a href="#services">التغليف</a>
 </div>
@@ -393,19 +392,6 @@ section{padding-block:80px}
 <div><a href="#contact" class="btn">اطلب موقعك</a></div>
 </div>
 </section>
-<section id="work" class="work">
-<div class="wrap">
-<div class="head reveal">
-<div><div class="eyebrow">Selected Work</div><h2 class="h2ar">من أعمالنا</h2></div>
-<a href="#contact">ناقش مشروعك</a>
-</div>
-<div class="grid3">
-<div class="w reveal"><div class="img"><div class="w1"><div class="tag"><b>Maison</b><small>FASHION</small></div></div></div><div class="meta"><b>هوية متجر أزياء</b><span>Branding</span></div></div>
-<div class="w reveal"><div class="img"><div class="w2"><div class="cup"><b>CAFÉ</b></div></div></div><div class="meta"><b>هوية وتغليف مقهى</b><span>Packaging</span></div></div>
-<div class="w reveal"><div class="img"><div class="w3"><div class="bk"><b>Company<br>Profile</b><i></i></div></div></div><div class="meta"><b>بروفايل شركة</b><span>Print · Web</span></div></div>
-</div>
-</div>
-</section>
 <section id="process" class="process">
 <div class="wrap">
 <div class="head reveal">
@@ -436,15 +422,7 @@ section{padding-block:80px}
 <div class="wrap reveal">
 <div class="eyebrow">Start a project</div>
 <h2 class="h2">Let's Work Together</h2>
-<p>اكتب بريدك ونرجع لك بتفاصيل المشروع وعرض السعر.</p>
-<form class="form" id="cf">
-<input type="email" id="em" placeholder="بريدك الإلكتروني" required>
-<button class="btn" type="submit">أرسل</button>
-</form>
-<div class="alt">
-<a href="mailto:hello@itsjune.online">hello@itsjune.online</a>
-<a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
-</div>
+<p>خلّنا نصمّم لعلامتك حضوراً يليق بها.</p>
 </div>
 </section>
 <section class="who">
@@ -460,8 +438,7 @@ section{padding-block:80px}
 <div class="fgrid">
 <div><img src="logo.png" alt="June Studio"><p style="opacity:.65;max-width:300px">نصمّم هويات ومواقع تليق بعلامتك.</p></div>
 <div><h4>Services</h4><ul><li><a href="#services">الهوية البصرية</a></li><li><a href="#services">تصميم المواقع</a></li><li><a href="#services">السوشال ميديا</a></li><li><a href="#services">المطبوعات</a></li></ul></div>
-<div><h4>Studio</h4><ul><li><a href="#work">أعمالنا</a></li><li><a href="#process">طريقة العمل</a></li><li><a href="#packages">الباقات</a></li><li><a href="#contact">تواصل</a></li></ul></div>
-<div><h4>Follow</h4><ul><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="#process">طريقة العمل</a></li><li><a href="#packages">الباقات</a></li><li><a href="#contact">تواصل</a></li></ul></div>
 </div>
 <div class="fbot"><span>© <span id="yr"></span> June Studio. جميع الحقوق محفوظة</span><span class="en">itsjune.online</span></div>
 </div>
@@ -486,9 +463,6 @@ const f=b.dataset.f;document.querySelectorAll('#svc .card').forEach(c=>c.classLi
 // reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-// form -> mail
-document.getElementById('cf').onsubmit=e=>{e.preventDefault();const v=document.getElementById('em').value;
-location.href='mailto:hello@itsjune.online?subject='+encodeURIComponent('مشروع جديد — June Studio')+'&body='+encodeURIComponent('بريدي: '+v+'\n\nتفاصيل المشروع:\n');};
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 </body>
