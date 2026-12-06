@@ -290,13 +290,19 @@ section{padding-block:110px}
 .form button{border:0;border-inline-start:1px solid var(--ink);padding-inline:34px}
 .contact .alt{margin-top:26px;font-size:13px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
 .contact .alt a{border-bottom:1px solid currentColor}
+/* whatsapp */
+.wa-float{position:fixed;bottom:22px;right:22px;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;z-index:45;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:transform .3s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.wa-btn svg{width:18px;height:18px;fill:currentColor}
+.contact .num{display:inline-block;margin-top:16px;font-family:var(--en);font-size:16px;letter-spacing:.08em;direction:ltr;border-bottom:1px solid currentColor}
 /* who */
 .who{text-align:center;padding-block:90px}
 .who img{width:220px;margin:0 auto 26px}
 .who p{max-width:700px;margin:0 auto;font-size:17px;opacity:.8}
 /* footer */
 footer{border-top:1px solid var(--line);padding:70px 0 30px;font-size:14px}
-.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
 .fgrid img{width:170px;margin-bottom:16px}
 .fgrid h4{font-family:var(--en);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;opacity:.55;font-weight:500}
 .fgrid ul{list-style:none;display:grid;gap:8px}
@@ -557,9 +563,9 @@ section{padding-block:80px}
 <a href="#contact">باقة مخصصة؟ تواصل معنا</a>
 </div>
 <div class="pk">
-<div class="p reveal"><div class="en">Essential</div><h3>الموقع الأساسي</h3><div class="price">1,500 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>موقع تعريفي صفحة واحدة</li><li>تصميم متجاوب مع الجوال</li><li>دومين لمدة سنة + استضافة</li><li>زر واتساب مباشر</li></ul><a href="#contact" class="btn btn--ghost">اطلب الباقة</a></div>
-<div class="p feat-p reveal"><div class="en">Signature</div><h3>الموقع الاحترافي</h3><div class="price">2,500 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>موقع متعدد الأقسام بتصميم مخصص</li><li>دومين لمدة سنة + استضافة</li><li>ربط واتساب وخرائط قوقل</li><li>تعديلين بعد التسليم</li></ul><a href="#contact" class="btn">اطلب الباقة</a></div>
-<div class="p reveal"><div class="en">Complete</div><h3>الشعار + الموقع</h3><div class="price">4,000 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>تصميم شعار وهوية</li><li>موقع احترافي كامل</li><li>دومين لمدة سنة + استضافة</li><li>قوالب سوشال ميديا</li></ul><a href="#contact" class="btn btn--ghost">اطلب الباقة</a></div>
+<div class="p reveal"><div class="en">Essential</div><h3>الموقع الأساسي</h3><div class="price">1,500 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>موقع تعريفي صفحة واحدة</li><li>تصميم متجاوب مع الجوال</li><li>دومين لمدة سنة + استضافة</li><li>زر واتساب مباشر</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%20(1%2C500%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn btn--ghost">اطلب الباقة</a></div>
+<div class="p feat-p reveal"><div class="en">Signature</div><h3>الموقع الاحترافي</h3><div class="price">2,500 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>موقع متعدد الأقسام بتصميم مخصص</li><li>دومين لمدة سنة + استضافة</li><li>ربط واتساب وخرائط قوقل</li><li>تعديلين بعد التسليم</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%20(2%2C500%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn">اطلب الباقة</a></div>
+<div class="p reveal"><div class="en">Complete</div><h3>الشعار + الموقع</h3><div class="price">4,000 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>تصميم شعار وهوية</li><li>موقع احترافي كامل</li><li>دومين لمدة سنة + استضافة</li><li>قوالب سوشال ميديا</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A7%D8%B1%20%2B%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20(4%2C000%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn btn--ghost">اطلب الباقة</a></div>
 </div>
 </div>
 </section>
@@ -567,7 +573,9 @@ section{padding-block:80px}
 <div class="wrap reveal">
 <div class="eyebrow">Start a project</div>
 <h2 class="h2">Let's Work Together</h2>
-<p>خلّنا نصمّم لعلامتك حضوراً يليق بها.</p>
+<p>خلّنا نصمّم لعلامتك حضوراً يليق بها. راسلنا على واتساب ونرد عليك بأسرع وقت.</p>
+<a class="btn wa-btn" href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%85%D8%B9%20June%20Studio" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.6c0 2.3.6 4.5 1.8 6.4L3 29l7.2-2.1c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.6S23 3 16 3zm0 23c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.2 1.2-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.7 4.8 10.7 10.7S21.9 26 16 26zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg> تواصل معنا واتساب</a>
+<div><a class="num" href="tel:+966535902115">0535902115</a></div>
 </div>
 </section>
 <section class="who">
@@ -583,11 +591,13 @@ section{padding-block:80px}
 <div class="fgrid">
 <div><img src="logo.png" alt="June Studio"><p style="opacity:.65;max-width:300px">نصمّم هويات ومواقع تليق بعلامتك.</p></div>
 <div><h4>Services</h4><ul><li><a href="#services">الهوية البصرية</a></li><li><a href="#services">تصميم المواقع</a></li><li><a href="#services">السوشال ميديا</a></li><li><a href="#services">المطبوعات</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="https://wa.me/966535902115" target="_blank" rel="noopener">واتساب</a></li><li><a href="tel:+966535902115" dir="ltr">0535902115</a></li></ul></div>
 <div><h4>Studio</h4><ul><li><a href="#work">أعمالنا</a></li><li><a href="#process">طريقة العمل</a></li><li><a href="#packages">الباقات</a></li><li><a href="#contact">تواصل</a></li></ul></div>
 </div>
 <div class="fbot"><span>© <span id="yr"></span> June Studio. جميع الحقوق محفوظة</span><span class="en">itsjune.online</span></div>
 </div>
 </footer>
+<a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1" class="wa-float" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.6c0 2.3.6 4.5 1.8 6.4L3 29l7.2-2.1c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.6S23 3 16 3zm0 23c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.2 1.2-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.7 4.8 10.7 10.7S21.9 26 16 26zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg></a>
 <a href="#top" class="totop" id="totop" aria-label="للأعلى"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 15l6-6 6 6"/></svg></a>
 <script>
 // ticker loop
