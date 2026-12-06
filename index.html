@@ -211,6 +211,18 @@ section{padding-block:110px}
 .pk .price{font-family:var(--en);font-size:46px;font-weight:600;line-height:1;margin:4px 0 6px}
 .pk .price small{font-family:var(--ar);font-size:15px;font-weight:500;opacity:.7}
 .pk .from{font-size:13px;opacity:.6;margin-bottom:22px}
+.feat+.feat{margin-top:28px}
+.feat.lt{background:#F6F8EE;color:var(--ink)}
+.feat.lt .feat__art{background:#C2D95A}
+.feat.lt .ar{color:#7d9a1e}
+.vg{display:flex;align-items:flex-end;justify-content:center;gap:clamp(14px,3vw,34px);width:100%}
+.vg-id{display:grid;gap:14px;width:clamp(96px,11vw,165px)}
+.vg-card{aspect-ratio:1;background:#F6F8EE;display:grid;place-items:center;box-shadow:0 22px 40px rgba(40,50,0,.22);transform:rotate(-4deg)}
+.vg-card img{width:62%}
+.vg-sw{display:flex;gap:8px}.vg-sw i{flex:1;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.6)}
+.vg-cup{width:clamp(70px,9vw,118px);aspect-ratio:.82;background:linear-gradient(90deg,#e9e7df,#fff 45%,#e4e2da);clip-path:polygon(0 0,100% 0,88% 100%,12% 100%);display:grid;align-items:center;filter:drop-shadow(0 18px 20px rgba(40,50,0,.25))}
+.vg-cup b{display:block;background:#C2D95A;color:#fff;font-family:var(--en);font-size:clamp(8px,.9vw,11px);letter-spacing:.2em;text-align:center;padding:12% 0;margin-inline:18%}
+.vg-ph{position:relative;width:clamp(120px,13vw,190px);aspect-ratio:375/812;border:6px solid #111;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 26px 50px rgba(40,50,0,.3);flex:none}
 /* process */
 .process{background:var(--ink);color:var(--cream)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(252,251,249,.18)}
@@ -265,6 +277,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 30px;font-size:14px}
 .feat{grid-template-columns:1fr}
 .feat__art{padding:40px 24px}
 .feat__txt{padding:44px 28px}
+.vg{gap:12px}.vg-ph{width:36vw}.vg-id{width:25vw}.vg-cup{width:15vw}
 .fgrid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
@@ -420,7 +433,7 @@ section{padding-block:80px}
 <section id="work">
 <div class="wrap">
 <div class="head reveal">
-<div><div class="eyebrow">Latest Work</div><h2 class="h2ar">من أعمالنا</h2></div>
+<div><div class="eyebrow">Selected Work</div><h2 class="h2ar">من أعمالنا</h2></div>
 <a href="#contact">ناقش مشروعك</a>
 </div>
 <div class="feat reveal">
@@ -432,17 +445,39 @@ section{padding-block:80px}
 </div>
 </div>
 <div class="feat__txt">
-<div class="tag">Logo · Web Design</div>
+<div class="tag">Logo · Identity · Web Design</div>
 <div class="title">Dar<br>Rasan</div>
 <div class="ar">دار رسن</div>
-<p>تصميم شعار وموقع إلكتروني لشركة دار رسن المتخصصة في تصميم وتنفيذ وتجهيز الفلل والشقق في المملكة.</p>
+<p>تصميم شعار وهوية بصرية وموقع إلكتروني لشركة دار رسن المتخصصة في تصميم وتنفيذ وتجهيز الفلل والشقق في المملكة.</p>
 <ul>
-<li>تصميم الشعار بخط عربي مميز</li>
+<li>تصميم الشعار والهوية البصرية</li>
 <li>موقع بواجهة داكنة فاخرة</li>
 <li>متجاوب بالكامل مع الجوال</li>
 <li>ربط الدومين والاستضافة وواتساب</li>
 </ul>
 <div><a href="https://darrasan.online/" target="_blank" rel="noopener" class="btn btn--light">زيارة الموقع ↗</a></div>
+</div>
+</div>
+<div class="feat lt reveal">
+<div class="feat__txt">
+<div class="tag">Brand Identity · Digital Menu</div>
+<div class="title">Vigore</div>
+<div class="ar">فيقوري</div>
+<p>هوية بصرية ومنيو إلكتروني لمقهى فيقوري، مع نظام نقاط ولاء للعملاء ومنيو لكل فرع.</p>
+<ul>
+<li>تصميم الهوية البصرية</li>
+<li>منيو إلكتروني بالأصناف والأسعار</li>
+<li>نظام نقاط ولاء للعملاء</li>
+<li>منيو خاص لكل فرع</li>
+</ul>
+<div><a href="https://vigorecafe.online/" target="_blank" rel="noopener" class="btn">زيارة المنيو ↗</a></div>
+</div>
+<div class="feat__art">
+<div class="vg">
+<div class="vg-id"><div class="vg-card"><img src="https://vigorecafe.online/img/logo.webp" onerror="this.onerror=null;this.src='vigore-logo.webp'" alt="Vigore"></div><div class="vg-sw"><i style="background:#C2D95A"></i><i style="background:#F6F8EE"></i><i style="background:#121212"></i></div></div>
+<div class="vg-cup"><b>VIGORE</b></div>
+<div class="vg-ph"><div class="screen" data-src="https://vigorecafe.online/" data-w="375" data-h="812" data-img="work/vigore-mobile.jpg"></div></div>
+</div>
 </div>
 </div>
 </div>
