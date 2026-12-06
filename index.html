@@ -190,6 +190,27 @@ section{padding-block:110px}
 .w3 .bk{width:56%;aspect-ratio:.72;background:var(--cream);box-shadow:14px 14px 0 rgba(0,0,0,.18);padding:12%;display:flex;flex-direction:column;justify-content:space-between}
 .w3 .bk b{font-family:var(--en);font-size:clamp(16px,1.8vw,26px);text-transform:uppercase;line-height:1}
 .w3 .bk i{height:40%;background:var(--blue)}
+/* featured work */
+.feat{display:grid;grid-template-columns:1.25fr 1fr;background:#0e0c0a;color:var(--cream);min-height:560px}
+.feat__art{position:relative;background:radial-gradient(700px 420px at 30% 40%,rgba(160,112,72,.35),transparent 70%),#0e0c0a;padding:56px 44px;display:grid;place-items:center;overflow:hidden}
+.dv{position:relative;width:100%;max-width:660px;aspect-ratio:16/11}
+.dv-lap{position:absolute;top:0;left:0;right:10%;bottom:13%;border:9px solid #1c1c1c;border-radius:12px 12px 0 0;background:#000;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.dv-base{position:absolute;left:-4%;right:6%;bottom:8%;height:5%;background:linear-gradient(#3b3b3b,#1d1d1d);border-radius:0 0 16px 16px}
+.dv-ph{position:absolute;right:0;bottom:0;width:24%;aspect-ratio:375/812;border:6px solid #111;border-radius:22px;overflow:hidden;background:#000;box-shadow:-16px 20px 40px rgba(0,0,0,.55)}
+.screen{position:absolute;inset:0;overflow:hidden}
+.screen img{width:100%;height:100%;object-fit:cover;object-position:top}
+.screen iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;pointer-events:none}
+.feat__txt{padding:56px 48px;display:flex;flex-direction:column;justify-content:center}
+.feat__txt .tag{font-family:var(--en);font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.6;margin-bottom:14px}
+.feat__txt .title{font-family:var(--en);font-weight:600;text-transform:uppercase;font-size:clamp(40px,4.6vw,70px);line-height:.92;direction:ltr;text-align:right}
+.feat__txt .ar{font-size:22px;font-weight:600;margin:10px 0 18px;color:#c9a27e}
+.feat__txt p{opacity:.8;max-width:440px;margin-bottom:24px}
+.feat__txt ul{list-style:none;display:grid;gap:10px;font-size:14px;margin-bottom:32px}
+.feat__txt li{display:flex;gap:12px;align-items:center}
+.feat__txt li::before{content:"";width:22px;height:1px;background:currentColor;opacity:.5}
+.pk .price{font-family:var(--en);font-size:46px;font-weight:600;line-height:1;margin:4px 0 6px}
+.pk .price small{font-family:var(--ar);font-size:15px;font-weight:500;opacity:.7}
+.pk .from{font-size:13px;opacity:.6;margin-bottom:22px}
 /* process */
 .process{background:var(--ink);color:var(--cream)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(252,251,249,.18)}
@@ -202,7 +223,7 @@ section{padding-block:110px}
 .pk{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .pk .p{border:1px solid var(--line);padding:40px 34px;display:flex;flex-direction:column;background:var(--cream);transition:.3s}
 .pk .p:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.06)}
-.pk .p.feat{background:var(--blue);border-color:var(--blue)}
+.pk .p.feat-p{background:var(--blue);border-color:var(--blue)}
 .pk .p .en{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
 .pk .p h3{font-size:24px;font-weight:600;margin:8px 0 18px}
 .pk .p ul{list-style:none;display:grid;gap:10px;font-size:14px;margin-bottom:34px;flex:1}
@@ -241,6 +262,9 @@ footer{border-top:1px solid var(--line);padding:70px 0 30px;font-size:14px}
 .steps{grid-template-columns:repeat(2,1fr)}
 .step:nth-child(3){border-inline-start:0;padding-inline-start:0}
 .pk{grid-template-columns:1fr}
+.feat{grid-template-columns:1fr}
+.feat__art{padding:40px 24px}
+.feat__txt{padding:44px 28px}
 .fgrid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
@@ -277,6 +301,7 @@ section{padding-block:80px}
 </a>
 <ul>
 <li><a href="#services">الخدمات</a></li>
+<li><a href="#work">أعمالنا</a></li>
 <li><a href="#process">طريقة العمل</a></li>
 <li><a href="#packages">الباقات</a></li>
 <li><a href="#contact">تواصل</a></li>
@@ -392,6 +417,36 @@ section{padding-block:80px}
 <div><a href="#contact" class="btn">اطلب موقعك</a></div>
 </div>
 </section>
+<section id="work">
+<div class="wrap">
+<div class="head reveal">
+<div><div class="eyebrow">Latest Work</div><h2 class="h2ar">من أعمالنا</h2></div>
+<a href="#contact">ناقش مشروعك</a>
+</div>
+<div class="feat reveal">
+<div class="feat__art">
+<div class="dv">
+<div class="dv-lap"><div class="screen" data-src="https://darrasan.online/" data-w="1440" data-h="900" data-img="work/darrasan-desktop.jpg"></div></div>
+<div class="dv-base"></div>
+<div class="dv-ph"><div class="screen" data-src="https://darrasan.online/" data-w="375" data-h="812" data-img="work/darrasan-mobile.jpg"></div></div>
+</div>
+</div>
+<div class="feat__txt">
+<div class="tag">Logo · Web Design</div>
+<div class="title">Dar<br>Rasan</div>
+<div class="ar">دار رسن</div>
+<p>تصميم شعار وموقع إلكتروني لشركة دار رسن المتخصصة في تصميم وتنفيذ وتجهيز الفلل والشقق في المملكة.</p>
+<ul>
+<li>تصميم الشعار بخط عربي مميز</li>
+<li>موقع بواجهة داكنة فاخرة</li>
+<li>متجاوب بالكامل مع الجوال</li>
+<li>ربط الدومين والاستضافة وواتساب</li>
+</ul>
+<div><a href="https://darrasan.online/" target="_blank" rel="noopener" class="btn btn--light">زيارة الموقع ↗</a></div>
+</div>
+</div>
+</div>
+</section>
 <section id="process" class="process">
 <div class="wrap">
 <div class="head reveal">
@@ -408,13 +463,13 @@ section{padding-block:80px}
 <section id="packages">
 <div class="wrap">
 <div class="head reveal">
-<div><div class="eyebrow">Packages</div><h2 class="h2ar">الباقات</h2></div>
+<div><div class="eyebrow">Website Packages</div><h2 class="h2ar">باقات تصميم المواقع</h2></div>
 <a href="#contact">باقة مخصصة؟ تواصل معنا</a>
 </div>
 <div class="pk">
-<div class="p reveal"><div class="en">Essential</div><h3>باقة الشعار</h3><ul><li>تصميم الشعار</li><li>نموذجين مبدئيين</li><li>الألوان والخطوط</li><li>ملفات بجميع الصيغ</li></ul><a href="#contact" class="btn btn--ghost">اطلب الباقة</a></div>
-<div class="p feat reveal"><div class="en">Signature</div><h3>الهوية الكاملة</h3><ul><li>الشعار وتنويعاته</li><li>دليل الهوية</li><li>بطاقات عمل وقوالب</li><li>قوالب سوشال ميديا</li></ul><a href="#contact" class="btn">اطلب الباقة</a></div>
-<div class="p reveal"><div class="en">Complete</div><h3>الهوية + الموقع</h3><ul><li>الهوية الكاملة</li><li>موقع تعريفي متجاوب</li><li>ربط الدومين والاستضافة</li><li>ربط واتساب ونموذج تواصل</li></ul><a href="#contact" class="btn btn--ghost">اطلب الباقة</a></div>
+<div class="p reveal"><div class="en">Essential</div><h3>الموقع الأساسي</h3><div class="price">1,500 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>موقع تعريفي صفحة واحدة</li><li>تصميم متجاوب مع الجوال</li><li>دومين لمدة سنة + استضافة</li><li>زر واتساب مباشر</li></ul><a href="#contact" class="btn btn--ghost">اطلب الباقة</a></div>
+<div class="p feat-p reveal"><div class="en">Signature</div><h3>الموقع الاحترافي</h3><div class="price">2,500 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>موقع متعدد الأقسام بتصميم مخصص</li><li>دومين لمدة سنة + استضافة</li><li>ربط واتساب وخرائط قوقل</li><li>تعديلين بعد التسليم</li></ul><a href="#contact" class="btn">اطلب الباقة</a></div>
+<div class="p reveal"><div class="en">Complete</div><h3>الشعار + الموقع</h3><div class="price">4,000 <small>ر.س</small></div><div class="from">يبدأ من</div><ul><li>تصميم شعار وهوية</li><li>موقع احترافي كامل</li><li>دومين لمدة سنة + استضافة</li><li>قوالب سوشال ميديا</li></ul><a href="#contact" class="btn btn--ghost">اطلب الباقة</a></div>
 </div>
 </div>
 </section>
@@ -438,7 +493,7 @@ section{padding-block:80px}
 <div class="fgrid">
 <div><img src="logo.png" alt="June Studio"><p style="opacity:.65;max-width:300px">نصمّم هويات ومواقع تليق بعلامتك.</p></div>
 <div><h4>Services</h4><ul><li><a href="#services">الهوية البصرية</a></li><li><a href="#services">تصميم المواقع</a></li><li><a href="#services">السوشال ميديا</a></li><li><a href="#services">المطبوعات</a></li></ul></div>
-<div><h4>Studio</h4><ul><li><a href="#process">طريقة العمل</a></li><li><a href="#packages">الباقات</a></li><li><a href="#contact">تواصل</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="#work">أعمالنا</a></li><li><a href="#process">طريقة العمل</a></li><li><a href="#packages">الباقات</a></li><li><a href="#contact">تواصل</a></li></ul></div>
 </div>
 <div class="fbot"><span>© <span id="yr"></span> June Studio. جميع الحقوق محفوظة</span><span class="en">itsjune.online</span></div>
 </div>
@@ -464,6 +519,12 @@ const f=b.dataset.f;document.querySelectorAll('#svc .card').forEach(c=>c.classLi
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('yr').textContent=new Date().getFullYear();
+// live previews
+{const live=/(^|\.)itsjune\.online$|github\.io$/.test(location.hostname);
+document.querySelectorAll(".screen").forEach(function(sc){const W=+sc.dataset.w,H=+sc.dataset.h;
+if(live){const f=document.createElement("iframe");f.src=sc.dataset.src;f.loading="lazy";f.tabIndex=-1;f.setAttribute("aria-hidden","true");f.style.width=W+"px";f.style.height=H+"px";sc.appendChild(f);
+const fit=function(){const k=sc.clientWidth/W;f.style.transform="scale("+k+")";f.style.height=(sc.clientHeight/k)+"px"};const ro=new ResizeObserver(fit);ro.observe(sc)}
+else{const i=new Image();i.src=sc.dataset.img;i.alt="";sc.appendChild(i)}})}
 </script>
 </body>
 </html>
