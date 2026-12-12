@@ -279,6 +279,14 @@ section{padding-block:110px}
 .vg-cup{width:clamp(70px,9vw,118px);aspect-ratio:.82;background:linear-gradient(90deg,#e9e7df,#fff 45%,#e4e2da);clip-path:polygon(0 0,100% 0,88% 100%,12% 100%);display:grid;align-items:center;filter:drop-shadow(0 18px 20px rgba(40,50,0,.25))}
 .vg-cup b{display:block;background:#C2D95A;color:#fff;font-family:var(--en);font-size:clamp(8px,.9vw,11px);letter-spacing:.2em;text-align:center;padding:12% 0;margin-inline:18%}
 .vg-ph{position:relative;width:clamp(120px,13vw,190px);aspect-ratio:375/812;border:6px solid #111;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 26px 50px rgba(40,50,0,.3);flex:none}
+.ptn{background:#0b0b0b;color:var(--cream)}
+.ptn .h2ar{color:var(--cream)}
+.ptn .head a{color:var(--cream)}
+.ptn-g{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(252,251,249,.14);border:1px solid rgba(252,251,249,.14)}
+.ptn-c{background:#0b0b0b;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:24px}
+.ptn-c img{height:clamp(38px,4.4vw,60px);width:auto;max-width:78%;object-fit:contain;opacity:.82;transition:opacity .3s,transform .3s}
+.ptn-c:hover img{opacity:1;transform:scale(1.05)}
+@media (max-width:760px){.ptn-g{grid-template-columns:repeat(2,1fr)}.ptn-c{padding:18px}}
 /* sub pages */
 .phero{position:relative;min-height:54vh;display:flex;align-items:flex-end;padding:170px 0 70px;color:var(--cream);background:radial-gradient(1000px 500px at 85% 15%,rgba(184,210,228,.3),transparent 60%),radial-gradient(800px 450px at 10% 95%,rgba(134,129,84,.45),transparent 60%),linear-gradient(160deg,#2b2a27 0%,#1b1b1a 55%,#34322b 100%)}
 .phero .t{font-family:var(--en);font-weight:600;text-transform:uppercase;font-size:clamp(44px,7vw,108px);line-height:.92;direction:ltr;text-align:right}
@@ -415,7 +423,7 @@ section{padding-block:80px}
 <li><a href="index.html" class="on">الرئيسية</a></li>
 <li><a href="identity.html">الهويات</a></li>
 <li><a href="work.html">أعمالنا</a></li>
-<li><a href="index.html#packages">الباقات</a></li>
+<li><a href="packages.html">الباقات</a></li>
 <li><a href="index.html#contact">تواصل</a></li>
 </ul>
 <a href="index.html#contact" class="cta">ابدأ مشروعك</a>
@@ -488,16 +496,10 @@ section{padding-block:80px}
 </div>
 </div>
 </section>
-<section id="packages">
+<section id="partners" class="ptn">
 <div class="wrap">
-<div class="head reveal">
-<div><div class="eyebrow">Pricing</div><h2 class="h2ar">الباقات والأسعار</h2></div>
-<a href="index.html#contact">باقة مخصصة؟ تواصل معنا</a>
-</div>
-<div class="pk-tabs reveal" role="tablist"><button type="button" class="on" data-pk="web" role="tab" aria-selected="true">تصميم المواقع</button><button type="button" data-pk="id" role="tab" aria-selected="false">الهويات التجارية</button></div>
-<div class="pk" data-pk-panel="web"><div class="p"><div class="en">Starter</div><h3>موقع انطلاقة</h3><div class="from">يبدأ من</div><div class="price">999 <small>ر.س</small></div><p class="pk-who">للمشاريع الناشئة اللي تبغى حضور سريع</p><ul><li>صفحة تعريفية واحدة بأقسام أساسية</li><li>تصميم متجاوب مع الجوال</li><li>دومين سنة + استضافة</li><li>زر واتساب مباشر</li><li>تسليم خلال 5 أيام عمل</li><li>تعديل واحد بعد التسليم</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A9%20(999%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn btn--ghost">اطلب الباقة</a></div><div class="p feat-p"><div class="en">Signature</div><h3>الموقع الاحترافي</h3><div class="from">يبدأ من</div><div class="price">1,999 <small>ر.س</small></div><p class="pk-who">الأنسب للشركات والمتاجر والكافيهات</p><ul><li>حتى 5 صفحات بتصميم مخصص</li><li>تصميم متجاوب + حركات وانتقالات</li><li>دومين سنة + استضافة</li><li>ربط واتساب وخرائط قوقل وسوشال</li><li>تهيئة أساسية لمحركات البحث (SEO)</li><li>تسليم خلال 10 أيام عمل</li><li>تعديلين بعد التسليم</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%20(1%2C999%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn">اطلب الباقة</a></div><div class="p"><div class="en">Premium</div><h3>الموقع المتكامل</h3><div class="from">يبدأ من</div><div class="price">3,499 <small>ر.س</small></div><p class="pk-who">للعلامات اللي تبغى موقع كامل بكل التفاصيل</p><ul><li>صفحات غير محدودة حسب الاحتياج</li><li>منيو رقمي أو معرض أعمال تفاعلي</li><li>عربي + إنجليزي</li><li>دومين سنة + استضافة</li><li>SEO متقدم وربط Google Analytics</li><li>تسليم خلال 15 يوم عمل</li><li>3 تعديلات + دعم شهر</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%20(3%2C499%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn btn--ghost">اطلب الباقة</a></div></div>
-<div class="pk" data-pk-panel="id" hidden><div class="p"><div class="en">Logo</div><h3>الشعار</h3><div class="from">يبدأ من</div><div class="price">999 <small>ر.س</small></div><p class="pk-who">شعار احترافي يمثل مشروعك</p><ul><li>3 مقترحات شعار مبدئية</li><li>تعديلين على المقترح المختار</li><li>نسخ الشعار (ملون، أبيض، أسود)</li><li>ملفات الطباعة والويب (AI, PDF, PNG, SVG)</li><li>تسليم خلال 5 أيام عمل</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A7%D8%B1%20(999%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn btn--ghost">اطلب الباقة</a></div><div class="p feat-p"><div class="en">Brand</div><h3>الهوية الأساسية</h3><div class="from">يبدأ من</div><div class="price">1,799 <small>ر.س</small></div><p class="pk-who">الأنسب للمشاريع الجديدة</p><ul><li>تصميم الشعار + 3 تعديلات</li><li>لوحة الألوان والخطوط</li><li>بطاقة عمل + ورق رسمي</li><li>قوالب سوشال ميديا (3 تصاميم)</li><li>دليل هوية مختصر</li><li>تسليم خلال 10 أيام عمل</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9%20(1%2C799%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn">اطلب الباقة</a></div><div class="p"><div class="en">Full Identity</div><h3>الهوية المتكاملة</h3><div class="from">يبدأ من</div><div class="price">2,999 <small>ر.س</small></div><p class="pk-who">للعلامات اللي تبغى حضور متكامل</p><ul><li>كل ما في الهوية الأساسية</li><li>دليل هوية كامل (Brand Guidelines)</li><li>مطبوعات: أكواب، أكياس، ملصقات، تغليف</li><li>منيو أو بروفايل حسب النشاط</li><li>موك أبات واقعية للعرض</li><li>تسليم خلال 15 يوم عمل</li></ul><a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9%20(2%2C999%20%D8%B1.%D8%B3)" target="_blank" rel="noopener" class="btn btn--ghost">اطلب الباقة</a></div></div>
-<p class="pk-note reveal">💡 تبغى هوية + موقع؟ اطلب الباقتين مع بعض وخذ خصم 15%. الأسعار لا تشمل ضريبة القيمة المضافة.</p>
+<div class="head reveal"><div><div class="eyebrow">Our Clients</div><h2 class="h2ar">شركاء النجاح</h2></div><a href="identity.html#portfolio">شاهد الهويات ←</a></div>
+<div class="ptn-g reveal"><div class="ptn-c"><img src="lg-shobak.webp" alt="Shobak Alshai" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-jiwan.webp" alt="Jiwan" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-albaida.webp" alt="Albaida" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-murtaj.webp" alt="Murtaj" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-sareem.webp" alt="Sareem" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-maydain.webp" alt="Maydain" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-naz.webp" alt="Naz" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-kenan.webp" alt="Kenan" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-kothlah.webp" alt="Kothlah" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-frost.webp" alt="Frost Flower" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-elegant.webp" alt="Elegant Women" loading="lazy" decoding="async"></div><div class="ptn-c"><img src="lg-ragheed.webp" alt="Ragheed" loading="lazy" decoding="async"></div></div>
 </div>
 </section>
 <section id="process" class="process">
@@ -536,7 +538,7 @@ section{padding-block:80px}
 <div><img src="logo.png" alt="June Studio"><p style="opacity:.65;max-width:300px">نصمّم هويات ومواقع تليق بعلامتك.</p></div>
 <div><h4>Services</h4><ul><li><a href="index.html#services">الهوية البصرية</a></li><li><a href="index.html#services">تصميم المواقع</a></li><li><a href="index.html#services">السوشال ميديا</a></li><li><a href="index.html#services">المطبوعات</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="https://wa.me/966535902115" target="_blank" rel="noopener">واتساب</a></li><li><a href="tel:+966535902115" dir="ltr">0535902115</a></li></ul></div>
-<div><h4>Studio</h4><ul><li><a href="identity.html">الهويات</a></li><li><a href="work.html">أعمالنا</a></li><li><a href="index.html#process">طريقة العمل</a></li><li><a href="index.html#packages">الباقات</a></li><li><a href="index.html#contact">تواصل</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="identity.html">الهويات</a></li><li><a href="work.html">أعمالنا</a></li><li><a href="index.html#process">طريقة العمل</a></li><li><a href="packages.html">الباقات</a></li><li><a href="index.html#contact">تواصل</a></li></ul></div>
 </div>
 <div class="fbot"><span>© <span id="yr"></span> June Studio. جميع الحقوق محفوظة</span><span class="en">itsjune.online</span></div>
 </div>
