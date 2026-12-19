@@ -405,6 +405,23 @@ section{padding-block:80px}
 .grid4{gap:18px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* teachers ad */
+.edu-ad{padding-block:64px 0}
+.edu-ad .box{position:relative;overflow:hidden;background:radial-gradient(700px 360px at 90% 0%,rgba(184,210,228,.28),transparent 60%),radial-gradient(600px 360px at 0% 100%,rgba(134,129,84,.45),transparent 60%),linear-gradient(160deg,#2b2a27 0%,#1b1b1a 55%,#34322b 100%);color:var(--cream);display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:56px 60px}
+.edu-ad .tag{display:inline-flex;gap:10px;align-items:center;font-family:var(--en);font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:16px}
+.edu-ad .tag b{background:var(--blue);color:var(--ink);padding:4px 10px;letter-spacing:.12em;font-weight:600}
+.edu-ad h2{font-size:clamp(26px,3vw,42px);font-weight:600;line-height:1.3}
+.edu-ad p{opacity:.85;margin-top:10px;max-width:560px;font-size:16px}
+.edu-ad .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.edu-ad .prices{display:grid;gap:10px}
+.edu-ad .pr{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(252,251,249,.2);padding-top:12px}
+.edu-ad .pr span{font-size:15px;opacity:.9}
+.edu-ad .pr b{font-family:var(--en);font-size:30px;font-weight:600}
+.edu-ad .pr b small{font-family:var(--ar);font-size:13px;font-weight:500;opacity:.7;margin-inline-start:4px}
+.edu-ad .pr.hl b{color:var(--blue)}
+.edu-ad .note{font-size:12px;opacity:.6;margin-top:6px}
+@media (max-width:900px){.edu-ad .box{grid-template-columns:1fr;padding:40px 28px}}
 </style>
 </head>
 <body>
@@ -426,7 +443,7 @@ section{padding-block:80px}
 <li><a href="index.html" class="on">الرئيسية</a></li>
 <li><a href="identity.html">الهويات</a></li>
 <li><a href="work.html">المواقع الإلكترونية</a></li>
-<li><a href="packages.html">الباقات</a></li>
+<li><a href="packages.html">الباقات</a></li><li><a href="courses.html">دورات الشركات</a></li><li><a href="education.html">دورات التعليم</a></li>
 <li><a href="index.html#contact">تواصل</a></li>
 </ul>
 <a href="index.html#contact" class="cta">ابدأ مشروعك</a>
@@ -459,6 +476,27 @@ section{padding-block:80px}
 <p>نصمّم هوية علامتك التجارية وموقعها الإلكتروني بأسلوب هادئ وفاخر يعكس قيمتها.</p>
 </div>
 <a href="index.html#services" class="btn btn--light">استكشف خدماتنا</a>
+</div>
+</div>
+</section>
+<section class="edu-ad" id="teachers-ad">
+<div class="wrap">
+<div class="box reveal">
+<div>
+<div class="tag"><b>جديد</b><span>For teachers · Online</span></div>
+<h2>دورات Claude و ChatGPT للمعلمين</h2>
+<p>حضّر دروسك، وابنِ اختباراتك وأنشطتك، وتواصل مع أولياء الأمور في وقت أقل، مع دورات أونلاين مباشرة وشهادة حضور وإتمام.</p>
+<div class="acts">
+<a href="education.html" class="btn btn--light">اكتشف دورات المعلمين</a>
+<a href="https://wa.me/966535902115?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF%20%D8%AF%D9%88%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86" target="_blank" rel="noopener" class="btn" style="background:transparent;border-color:var(--cream);color:var(--cream)">سجّل عبر واتساب</a>
+</div>
+</div>
+<div class="prices">
+<div class="pr"><span>ورشة المعلم · 4 ساعات</span><b>249<small>ر.س</small></b></div>
+<div class="pr hl"><span>الدورة الشاملة للمعلمين · 8 ساعات</span><b>449<small>ر.س</small></b></div>
+<div class="pr"><span>باقة المدارس · 10 معلمين</span><b>2,999<small>ر.س</small></b></div>
+<div class="note">أونلاين بالكامل · شهادة حضور وإتمام · الأسعار لا تشمل الضريبة</div>
+</div>
 </div>
 </div>
 </section>
@@ -544,7 +582,7 @@ section{padding-block:80px}
 <div><img src="logo.png" alt="June Studio"><p style="opacity:.65;max-width:300px">نصمّم هويات ومواقع تليق بعلامتك.</p></div>
 <div><h4>Services</h4><ul><li><a href="index.html#services">الهوية البصرية</a></li><li><a href="index.html#services">تصميم المواقع</a></li><li><a href="index.html#services">السوشال ميديا</a></li><li><a href="index.html#services">المطبوعات</a></li><li><a href="index.html#services">التصميم الداخلي</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="https://wa.me/966535902115" target="_blank" rel="noopener">واتساب</a></li><li><a href="tel:+966535902115" dir="ltr">0535902115</a></li></ul></div>
-<div><h4>Studio</h4><ul><li><a href="identity.html">الهويات</a></li><li><a href="work.html">المواقع الإلكترونية</a></li><li><a href="index.html#process">طريقة العمل</a></li><li><a href="packages.html">الباقات</a></li><li><a href="index.html#contact">تواصل</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="identity.html">الهويات</a></li><li><a href="work.html">المواقع الإلكترونية</a></li><li><a href="index.html#process">طريقة العمل</a></li><li><a href="packages.html">الباقات</a></li><li><a href="courses.html">دورات الشركات</a></li><li><a href="education.html">دورات التعليم</a></li><li><a href="index.html#contact">تواصل</a></li></ul></div>
 </div>
 <div class="fbot"><span>© <span id="yr"></span> June Studio. جميع الحقوق محفوظة</span><span class="en">itsjune.online</span></div>
 </div>
